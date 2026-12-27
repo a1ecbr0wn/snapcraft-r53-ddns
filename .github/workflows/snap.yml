@@ -8,6 +8,9 @@ on:
         description: "Version number of release to snap"
         required: true
 
+permissions:
+  contents: read
+
 jobs:
   generate-formula:
     name: "Generate a snap file"
