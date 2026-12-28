@@ -40,7 +40,7 @@ jobs:
 
       - name: "Create Pull Request"
         id: cpr
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.PAT }}
           commit-message: Update snap to r53-ddns ${{ env.snap_version }}
